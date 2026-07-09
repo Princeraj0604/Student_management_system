@@ -6,7 +6,8 @@ const addStudent = async (req, res) => {
         res.status(201).send("Student Added Successfully")
         
     } 
-    catch(error){
+    catch(err){
+        console.log(err);
         res.status(500).send("Error: " + err.message);
     }
 };
